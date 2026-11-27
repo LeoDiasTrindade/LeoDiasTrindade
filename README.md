@@ -1,12 +1,23 @@
-<h2> Leonardo Dias Trindade </h2>
+# Leonardo Dias Trindade
 
-<img align='right' src="https://media0.giphy.com/media/3oKIPEqDGUULpEU0aQ/giphy.gif" width="200">
+Estudante de Ciência de Dados na UFABC com interesse em estatística e modelagem de dados.
 
-<p><em><img src="https://media4.giphy.com/media/kC33l13S3EwkP1uslB/giphy.gif" width="30"> Estudante do Bacharelado de Ciências e Tecnologia na Universidade Federal do ABC.
-</br>
-<img src="https://media0.giphy.com/media/OJTxHkKwcM5lfi2OnW/giphy.gif" width="30"> Interessado em Estatística e Modelagem Matemática. </em></p>
-
-[![Linkedin: leonardodiastrindade](https://img.shields.io/badge/-leonardodiastrindade-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/leonardodiastrindade/)](https://www.linkedin.com/in/leonardodiastrindade)
-[![GitHub LeonardoDiasTrindade](https://img.shields.io/github/followers/LeoDiasTrindade?label=follow&style=social)](https://github.com/LeoDiasTrindade)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
 
 ---
+
+## Projetos
+
+| | |
+|---|---|
+| <a href="https://github.com/LeoDiasTrindade/bons-maus-pagadores"><img src="https://raw.githubusercontent.com/LeoDiasTrindade/bons-maus-pagadores/master/docs/apresentacao/deck/assets/slide_roc.png" width="280" alt="Curvas ROC: random forest 0,866 e regressão logística 0,858"></a> | **[Good and Bad Payers](https://github.com/LeoDiasTrindade/bons-maus-pagadores)**<br>Previsão de inadimplência de crédito|
+
+---
+
+## Contato
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leonardodiastrindade)
