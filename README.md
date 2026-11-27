@@ -15,7 +15,8 @@ Estudante de Ciência de Dados na UFABC com interesse em estatística e modelage
 
 | | |
 |---|---|
-| <a href="https://github.com/LeoDiasTrindade/bons-maus-pagadores"><img src="https://raw.githubusercontent.com/LeoDiasTrindade/bons-maus-pagadores/master/docs/apresentacao/deck/assets/slide_roc.png" width="280" alt="Curvas ROC: random forest 0,866 e regressão logística 0,858"></a> | **[Good and Bad Payers](https://github.com/LeoDiasTrindade/bons-maus-pagadores)**<br>Previsão de inadimplência de crédito|
+| <a href="https://github.com/LeoDiasTrindade/bons-maus-pagadores"><img src="https://raw.githubusercontent.com/LeoDiasTrindade/bons-maus-pagadores/master/docs/apresentacao/deck/assets/slide_roc.png" width="200" alt="Curvas ROC: random forest 0,866 e regressão logística 0,858"></a> | **[Good and Bad Payers](https://github.com/LeoDiasTrindade/bons-maus-pagadores)**<br>Previsão de inadimplência de crédito |
+| <a href="https://github.com/LeoDiasTrindade/macacos_mordedores"><img src="https://raw.githubusercontent.com/LeoDiasTrindade/macacos_mordedores/main/data/macaco_01.png" width="200" alt="Carinha de macaco usada na atividade de árvores de decisão"></a> | **[Macacos Mordedores](https://github.com/LeoDiasTrindade/macacos_mordedores)**<br>Atividade de letramento em IA para crianças de 11 a 13 anos: árvores de decisão com cartas de macacos, com slides e notebook em Python. Adaptada de IA Desplugada. |
 
 ---
 
